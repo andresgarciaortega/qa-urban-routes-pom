@@ -1,6 +1,6 @@
 # File with constants
 
-URBAN_ROUTES_URL="https://cnt-efd92a79-5332-40f2-87db-f508f11d2cf5.containerhub.tripleten-services.com/?lng=es"
+URBAN_ROUTES_URL="https://cnt-d5ce5d9e-be06-4b69-9427-a199caf91693.containerhub.tripleten-services.com/?lng=es"
 ADDRESS_FROM='East 2nd Street, 601'
 ADDRESS_TO='1300 1st St'
 PHONE_NUMBER='+1 123 123 12 12'
